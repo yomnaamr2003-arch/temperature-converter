@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Temperature Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <h1>Temperature Converter</h1>
+    <p>Type in any field — the other two update live.</p>
+  </header>
+
+  <div class="card">
+    <div class="field" id="field-c">
+      <div class="badge c">°C</div>
+      <div class="field-body">
+        <div class="field-label">Celsius</div>
+        <div class="field-input-row">
+          <input type="text" id="input-c" inputmode="decimal" placeholder="0" autocomplete="off">
+          <span class="unit-suffix">°C</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="field" id="field-f">
+      <div class="badge f">°F</div>
+      <div class="field-body">
+        <div class="field-label">Fahrenheit</div>
+        <div class="field-input-row">
+          <input type="text" id="input-f" inputmode="decimal" placeholder="0" autocomplete="off">
+          <span class="unit-suffix">°F</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="field" id="field-k">
+      <div class="badge k">K</div>
+      <div class="field-body">
+        <div class="field-label">Kelvin</div>
+        <div class="field-input-row">
+          <input type="text" id="input-k" inputmode="decimal" placeholder="0" autocomplete="off">
+          <span class="unit-suffix">K</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="error-msg" id="error-msg"></div>
+
+    <div class="scale">
+      <div class="scale-marker" id="scale-marker" style="left:38%"></div>
+    </div>
+    <div class="scale-labels">
+      <span>Freezing cold</span>
+      <span>Comfortable</span>
+      <span>Very hot</span>
+    </div>
+  </div>
+
+  <footer>Absolute zero (−273.15°C / −459.67°F / 0 K) is the lower limit.</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
